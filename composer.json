@@ -1,0 +1,10 @@
+{
+    "name": "practice/php-auth-rbac",
+    "description": "Core PHP + MySQL practice project: Session and JWT authentication",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0",
+        "firebase/php-jwt": "^6.10"
+    }
+}
